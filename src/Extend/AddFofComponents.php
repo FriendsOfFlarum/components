@@ -21,7 +21,7 @@ class AddFofComponents implements ExtenderInterface
 {
     public static $initialized = false;
 
-    public function extend(Container $container, Extension $extension = null)
+    public function extend(Container $container, ?Extension $extension = null)
     {
         if (self::$initialized) {
             return;
